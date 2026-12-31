@@ -1,0 +1,11 @@
+# Lab credentials and secrets (never commit)
+*.csv
+*credentials*
+.env
+.env.*
+!.env.example
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
