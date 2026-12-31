@@ -4,6 +4,21 @@ Author: **Ganesha HK** — Offensive Security Analyst
 
 A multi-stage internal Active Directory security assessment and red-team lab built on an isolated VirtualBox network (`nexora.local`, `192.168.56.0/24`). The project covers lab infrastructure setup, vulnerability design, three escalating attack paths, penetration test reporting, and CTF-style walkthroughs.
 
+> [!WARNING]
+> **Simulated lab for educational and authorized security testing only.** Nexora is a fictional environment built and attacked solely to practice Active Directory skills. Do not use any technique from this repository against systems you do not own or have explicit permission to test.
+
+## ⚠️ Disclaimer — Authorized & Simulated Lab Use Only
+
+- **Simulated home lab only:** “Nexora Systems” (`nexora.local`) is a fictional organization created by the author inside an isolated VirtualBox network (`192.168.56.0/24`). It is **not** a real company, client engagement, or production network — all paths, compromises, and credentials belong solely to this self-built practice lab.
+- **Strictly authorized purposes only:** This material is published exclusively for **education, skill development, and authorized security testing**. You may only apply these techniques in environments you own or where you have **explicit prior permission** to test.
+- **No unauthorized testing:** Running these techniques against third-party systems, corporate networks, or live organizations without written authorization is illegal and strictly prohibited. Any misuse is entirely the user's responsibility.
+- **Isolated reproduction:** If you rebuild this lab, run it only on an isolated host-only/private virtual network with no bridge to production or public networks.
+- **Provided as-is:** Reports and walkthroughs document a point-in-time simulated exercise and are provided without warranty of completeness or fitness for any particular purpose.
+
+### Credential handling
+
+- The master credential export (`nexora-credentials.csv`) is **intentionally excluded** from this repository and ignored via `.gitignore`. Credentials and flags mentioned inside the PDFs belong only to simulated user accounts inside this isolated lab.
+
 ## Repository structure
 
 ```text
@@ -39,8 +54,3 @@ paths/
 1. Start with `setup/lab-setup-guide.pdf` to understand the infrastructure, domains, VMs, and network segmentation.
 2. Work through **Path A -> Path B -> Path C** in order.
 3. `evidence/snapshot-evidence.pdf` documents the VirtualBox snapshot lifecycle and clean-baseline revert performed after Path A before Path B vulnerability injection (stored once because the same evidence applies to the lab baseline transition).
-
-## Credential handling & disclaimer
-
-- The master credential export (`nexora-credentials.csv`) is **intentionally excluded** from this repository and ignored via `.gitignore`. Individual writeups and reports show only the credentials/flags needed to explain each step.
-- All content is for **educational and authorized security testing** on a self-contained lab network. Do not use the techniques against systems without explicit authorization.
